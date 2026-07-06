@@ -1,0 +1,356 @@
+- generic [ref=e2]:
+  - generic:
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+    - generic:
+      - img
+  - button "Modo noche" [ref=e3] [cursor=pointer]:
+    - img [ref=e5]
+    - generic [ref=e11]: Modo noche
+  - button:
+    - img
+  - button "WhatsApp 💬" [ref=e12] [cursor=pointer]:
+    - generic [ref=e13]:
+      - img [ref=e18]
+      - generic [ref=e20]: WhatsApp 💬
+  - banner [ref=e22]:
+    - generic [ref=e24]:
+      - generic [ref=e25]:
+        - img [ref=e27]
+        - generic [ref=e29]:
+          - heading "Aroma y Sabor" [level=1] [ref=e30]
+          - paragraph [ref=e31]: Pastelería Gourmet
+      - navigation [ref=e32]:
+        - button "inicio" [ref=e33] [cursor=pointer]
+        - button "productos" [ref=e34] [cursor=pointer]
+        - button "historia" [ref=e35] [cursor=pointer]
+        - button "Nuestros Trabajos" [ref=e36] [cursor=pointer]
+        - button "contacto" [ref=e37] [cursor=pointer]
+  - generic [ref=e42]:
+    - generic [ref=e43]:
+      - img [ref=e45]
+      - generic [ref=e52]: Desde 2015
+    - heading "Sabores que despiertan emociones" [level=2] [ref=e53]:
+      - text: Sabores que
+      - generic [ref=e54]: despiertan emociones
+    - paragraph [ref=e57]: Yerses Malagon
+    - paragraph [ref=e58]: Tortas artesanales y postres gourmet que transforman cada momento en una experiencia única e inolvidable.
+    - generic [ref=e60]:
+      - img "Aroma y Sabor - Pastelería Gourmet" [ref=e61]
+      - button [ref=e62] [cursor=pointer]:
+        - img [ref=e64]
+    - generic [ref=e68]:
+      - button "Explorar Tortas" [ref=e69] [cursor=pointer]
+      - button "Ver Nuestros Trabajos" [ref=e70] [cursor=pointer]
+  - generic [ref=e72]:
+    - generic [ref=e73]:
+      - generic [ref=e74]: 🍰 Especialidades de Pastelería
+      - heading "Tortas Artesanales" [level=2] [ref=e75]
+      - paragraph [ref=e76]: Cada torta es una obra de arte elaborada con ingredientes premium y técnicas tradicionales.
+    - generic [ref=e77]:
+      - button [ref=e78] [cursor=pointer]:
+        - img [ref=e79]
+      - button [ref=e81] [cursor=pointer]:
+        - img [ref=e82]
+      - generic [ref=e84]:
+        - generic [ref=e86]:
+          - generic [ref=e87]:
+            - img "Red Velvet Premium" [ref=e88]
+            - generic [ref=e90]: $75.000
+            - generic [ref=e92]: Clásica
+          - generic [ref=e94]:
+            - heading "Red Velvet Premium" [level=4] [ref=e95]
+            - paragraph [ref=e96]: Exquisita torta red velvet con frosting de queso crema y decoración artesanal
+            - generic [ref=e97]:
+              - img [ref=e98]
+              - img [ref=e100]
+              - img [ref=e102]
+              - img [ref=e104]
+              - img [ref=e106]
+              - generic [ref=e108]: (4.9)
+        - generic [ref=e110]:
+          - generic [ref=e111]:
+            - img "Cheesecake Frutos Rojos" [ref=e112]
+            - generic [ref=e114]: $68.000
+            - generic [ref=e116]: Gourmet
+          - generic [ref=e118]:
+            - heading "Cheesecake Frutos Rojos" [level=4] [ref=e119]
+            - paragraph [ref=e120]: Cremoso cheesecake con coulis de frutos del bosque y base de galleta
+            - generic [ref=e121]:
+              - img [ref=e122]
+              - img [ref=e124]
+              - img [ref=e126]
+              - img [ref=e128]
+              - img [ref=e130]
+              - generic [ref=e132]: (4.9)
+        - generic [ref=e134]:
+          - generic [ref=e135]:
+            - img "Chocolate Rosa Elegante" [ref=e136]
+            - generic [ref=e138]: $82.000
+            - generic [ref=e140]: Premium
+          - generic [ref=e142]:
+            - heading "Chocolate Rosa Elegante" [level=4] [ref=e143]
+            - paragraph [ref=e144]: Delicada torta de chocolate con ganache rosa y decoración floral
+            - generic [ref=e145]:
+              - img [ref=e146]
+              - img [ref=e148]
+              - img [ref=e150]
+              - img [ref=e152]
+              - img [ref=e154]
+              - generic [ref=e156]: (4.9)
+        - generic [ref=e158]:
+          - generic [ref=e159]:
+            - img "Naked Cake Vainilla" [ref=e160]
+            - generic [ref=e162]: $65.000
+            - generic [ref=e164]: Natural
+          - generic [ref=e166]:
+            - heading "Naked Cake Vainilla" [level=4] [ref=e167]
+            - paragraph [ref=e168]: Torta estilo naked con crema de vainilla y frutos frescos
+            - generic [ref=e169]:
+              - img [ref=e170]
+              - img [ref=e172]
+              - img [ref=e174]
+              - img [ref=e176]
+              - img [ref=e178]
+              - generic [ref=e180]: (4.9)
+        - generic [ref=e182]:
+          - generic [ref=e183]:
+            - img "Tres Leches Artesanal" [ref=e184]
+            - generic [ref=e186]: $58.000
+            - generic [ref=e188]: Tradicional
+          - generic [ref=e190]:
+            - heading "Tres Leches Artesanal" [level=4] [ref=e191]
+            - paragraph [ref=e192]: Clásica tres leches con toque gourmet y decoración especial
+            - generic [ref=e193]:
+              - img [ref=e194]
+              - img [ref=e196]
+              - img [ref=e198]
+              - img [ref=e200]
+              - img [ref=e202]
+              - generic [ref=e204]: (4.9)
+        - generic [ref=e206]:
+          - generic [ref=e207]:
+            - img "Torta Arcoíris" [ref=e208]
+            - generic [ref=e210]: $78.000
+            - generic [ref=e212]: Especial
+          - generic [ref=e214]:
+            - heading "Torta Arcoíris" [level=4] [ref=e215]
+            - paragraph [ref=e216]: Colorida torta de capas con crema de mantequilla y sorpresa interior
+            - generic [ref=e217]:
+              - img [ref=e218]
+              - img [ref=e220]
+              - img [ref=e222]
+              - img [ref=e224]
+              - img [ref=e226]
+              - generic [ref=e228]: (4.9)
+        - generic [ref=e230]:
+          - generic [ref=e231]:
+            - img "Black Forest Premium" [ref=e232]
+            - generic [ref=e234]: $85.000
+            - generic [ref=e236]: Premium
+          - generic [ref=e238]:
+            - heading "Black Forest Premium" [level=4] [ref=e239]
+            - paragraph [ref=e240]: Selva negra gourmet con cerezas frescas y chocolate belga
+            - generic [ref=e241]:
+              - img [ref=e242]
+              - img [ref=e244]
+              - img [ref=e246]
+              - img [ref=e248]
+              - img [ref=e250]
+              - generic [ref=e252]: (4.9)
+        - generic [ref=e254]:
+          - generic [ref=e255]:
+            - img "Lemon Drizzle Cake" [ref=e256]
+            - generic [ref=e258]: $62.000
+            - generic [ref=e260]: Cítrica
+          - generic [ref=e262]:
+            - heading "Lemon Drizzle Cake" [level=4] [ref=e263]
+            - paragraph [ref=e264]: Torta de limón con glaseado cítrico y decoración fresca
+            - generic [ref=e265]:
+              - img [ref=e266]
+              - img [ref=e268]
+              - img [ref=e270]
+              - img [ref=e272]
+              - img [ref=e274]
+              - generic [ref=e276]: (4.9)
+  - generic [ref=e280]:
+    - generic [ref=e281]: 👨‍🍳 Nuestra Historia
+    - heading "Una Pasión que se Convirtió en Arte Gourmet" [level=2] [ref=e282]
+    - generic [ref=e283]:
+      - paragraph [ref=e284]: Todo comenzó en 2015 cuando nuestro maestro pastelero Yerses Malagon decidió elevar la repostería tradicional a un nivel gourmet, combinando técnicas clásicas francesas con sabores locales únicos.
+      - paragraph [ref=e285]: Con más de 8 años perfeccionando cada receta, hemos creado un universo de sabores que despierta emociones y crea memorias inolvidables en cada bocado.
+      - paragraph [ref=e286]: "Utilizamos únicamente ingredientes premium: chocolate belga, vainilla de Madagascar, café colombiano de origen y frutas de temporada seleccionadas personalmente."
+    - generic [ref=e287]:
+      - generic [ref=e288]:
+        - generic [ref=e289]: 8+
+        - generic [ref=e290]: Años de Maestría
+      - generic [ref=e291]:
+        - generic [ref=e292]: 2500+
+        - generic [ref=e293]: Clientes Satisfechos
+      - generic [ref=e294]:
+        - generic [ref=e295]: 75+
+        - generic [ref=e296]: Creaciones Únicas
+    - generic [ref=e298]:
+      - img "Chef trabajando" [ref=e299]
+      - img "Proceso artesanal" [ref=e300]
+      - img "Ingredientes premium" [ref=e301]
+      - img "Clientes satisfechos" [ref=e302]
+  - generic [ref=e304]:
+    - generic [ref=e305]:
+      - generic [ref=e306]: 🎥 Nuestros Trabajos
+      - heading "Eventos y Catering Realizados" [level=2] [ref=e307]
+      - paragraph [ref=e308]: Descubre algunos de los eventos y celebraciones que hemos tenido el honor de endulzar con nuestras creaciones.
+    - generic [ref=e309]:
+      - button [ref=e310] [cursor=pointer]:
+        - img [ref=e311]
+      - button [ref=e313] [cursor=pointer]:
+        - img [ref=e314]
+      - generic [ref=e316]:
+        - generic [ref=e318]:
+          - generic [ref=e319]:
+            - img "Boda Jardín Secreto" [ref=e320]
+            - generic [ref=e322]: 🎥 Video
+            - generic [ref=e324]: Diciembre 2023
+            - img [ref=e327]
+          - generic [ref=e330]:
+            - generic [ref=e331]:
+              - img [ref=e332]
+              - heading "Boda Jardín Secreto" [level=3] [ref=e335]
+            - paragraph [ref=e336]: Catering completo para 150 personas con menú gourmet
+        - generic [ref=e338]:
+          - generic [ref=e339]:
+            - img "Evento Corporativo Tech" [ref=e340]
+            - generic [ref=e342]: 📸 Imagen
+            - generic [ref=e344]: Noviembre 2023
+          - generic [ref=e346]:
+            - generic [ref=e347]:
+              - img [ref=e348]
+              - heading "Evento Corporativo Tech" [level=3] [ref=e351]
+            - paragraph [ref=e352]: Buffet saludable para empresa tecnológica
+        - generic [ref=e354]:
+          - generic [ref=e355]:
+            - img "Cumpleaños Temático" [ref=e356]
+            - generic [ref=e358]: 🎥 Video
+            - generic [ref=e360]: Octubre 2023
+            - img [ref=e363]
+          - generic [ref=e366]:
+            - generic [ref=e367]:
+              - img [ref=e368]
+              - heading "Cumpleaños Temático" [level=3] [ref=e371]
+            - paragraph [ref=e372]: Torta personalizada y mesa dulce completa
+        - generic [ref=e374]:
+          - generic [ref=e375]:
+            - img "Graduación Familiar" [ref=e376]
+            - generic [ref=e378]: 📸 Imagen
+            - generic [ref=e380]: Septiembre 2023
+          - generic [ref=e382]:
+            - generic [ref=e383]:
+              - img [ref=e384]
+              - heading "Graduación Familiar" [level=3] [ref=e387]
+            - paragraph [ref=e388]: Catering íntimo con opciones veganas
+        - generic [ref=e390]:
+          - generic [ref=e391]:
+            - img "Lanzamiento Producto" [ref=e392]
+            - generic [ref=e394]: 🎥 Video
+            - generic [ref=e396]: Agosto 2023
+            - img [ref=e399]
+          - generic [ref=e402]:
+            - generic [ref=e403]:
+              - img [ref=e404]
+              - heading "Lanzamiento Producto" [level=3] [ref=e407]
+            - paragraph [ref=e408]: Catering premium para evento de marca
+        - generic [ref=e410]:
+          - generic [ref=e411]:
+            - img "Aniversario Empresarial" [ref=e412]
+            - generic [ref=e414]: 📸 Imagen
+            - generic [ref=e416]: Julio 2023
+          - generic [ref=e418]:
+            - generic [ref=e419]:
+              - img [ref=e420]
+              - heading "Aniversario Empresarial" [level=3] [ref=e423]
+            - paragraph [ref=e424]: Buffet gourmet para celebración corporativa
+  - generic [ref=e426]:
+    - generic [ref=e427]:
+      - generic [ref=e428]: 📞 Contáctanos
+      - heading "¿Listo para una Experiencia Única?" [level=2] [ref=e429]
+      - paragraph [ref=e430]: Estamos aquí para crear experiencias gastronómicas únicas. Contáctanos por WhatsApp y hagamos realidad tus sueños más dulces y saludables.
+    - generic [ref=e434]:
+      - heading "Información de Contacto" [level=3] [ref=e435]
+      - generic [ref=e436]:
+        - generic [ref=e437]:
+          - img [ref=e439]
+          - paragraph [ref=e442]: +57 300 123 4567
+        - generic [ref=e443]:
+          - img [ref=e445]
+          - paragraph [ref=e449]: "Calle 123 #45-67, Bogotá"
+      - heading "Horarios de Atención" [level=4] [ref=e450]
+      - generic [ref=e451]:
+        - paragraph [ref=e452]: "Lunes a Viernes: 8:00 AM - 7:00 PM"
+        - paragraph [ref=e453]: "Sábados: 9:00 AM - 6:00 PM"
+        - paragraph [ref=e454]: "Domingos: 10:00 AM - 4:00 PM"
+      - paragraph [ref=e455]: ¡Usa nuestro botón de torta para contactarnos directamente! 🍰
+  - contentinfo [ref=e456]:
+    - generic [ref=e457]:
+      - generic [ref=e458]:
+        - generic [ref=e459]:
+          - generic [ref=e460]:
+            - img [ref=e462]
+            - generic [ref=e464]:
+              - heading "Aroma y Sabor" [level=3] [ref=e465]
+              - paragraph [ref=e466]: Pastelería Gourmet
+          - paragraph [ref=e467]: Creando experiencias gastronómicas únicas desde 2015 con ingredientes premium y técnicas artesanales que despiertan emociones.
+        - generic [ref=e468]:
+          - heading "Productos Gourmet" [level=4] [ref=e469]
+          - list [ref=e470]:
+            - listitem [ref=e471]:
+              - link "Tortas Artesanales" [ref=e472] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e473]:
+              - link "Catering Premium" [ref=e474] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e475]:
+              - link "Eventos Especiales" [ref=e476] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e477]:
+              - link "Celebraciones Únicas" [ref=e478] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=e479]:
+          - heading "Contacto" [level=4] [ref=e480]
+          - list [ref=e481]:
+            - listitem [ref=e482]: +57 300 123 4567
+            - listitem [ref=e483]: "Calle 123 #45-67, Bogotá"
+            - listitem [ref=e484]: "Lun-Vie: 8AM-7PM"
+        - generic [ref=e485]:
+          - heading "Síguenos" [level=4] [ref=e486]
+          - generic [ref=e487]:
+            - link [ref=e488] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e496]
+            - link [ref=e499] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e507]
+            - link [ref=e509] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e517]
+          - paragraph [ref=e520]: "Comparte tus momentos dulces con #AromaYSabor"
+      - paragraph [ref=e522]: © 2025 Aroma y Sabor. Todos los derechos reservados. Hecho con ❤️ para despertar emociones a través del sabor.
